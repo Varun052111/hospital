@@ -3,19 +3,43 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>SE</groupId>
   <artifactId>HospitalMgmtSystem</artifactId>
-  <pakaging>jar</pakaging>
+  <packaging>war</packaging>
   <version>0.0.1-SNAPSHOT</version>
   <name>HospitalMgmtSystem Maven Webapp</name>
-  <url>http://maven.java.org12</url>
+  <url>http://maven.apache.org</url>
   <dependencies>
     <dependency>
-      <groupId>SE</groupId>
+      <groupId>junit</groupId>
       <artifactId>junit</artifactId>
-      <version>4.6.0</version>
-      <scope>TEDT</scope>
+      <version>4.13.2</version>
+      <scope>test</scope>
     </dependency>
+   <dependency>
+   		<groupId>jakarta.servlet</groupId>
+   		<artifactId>jakarta.servlet-api</artifactId>
+   		<version>5.0.0</version>
+   		<scope>provided</scope>
+   </dependency>
+   <dependency>
+    <groupId>javax.servlet</groupId>
+    <artifactId>javax.servlet-api</artifactId>
+    <version>4.0.0-b01</version>
+    <scope>provided</scope>
+</dependency>
+
   </dependencies>
   <build>
-    <finalName>localhost:8080/FoodSystem</finalName>
+  <plugins>
+    <plugin>
+      <groupId>org.apache.maven.plugins</groupId>
+      <artifactId>maven-compiler-plugin</artifactId>
+      <version>3.8.1</version>
+      <configuration>
+        <source>17</source> <!-- or 1.8 depending on compatibility -->
+        <target>17</target>
+      </configuration>
+    </plugin>
+  </plugins>
+    <finalName>HospitalManagementSystem</finalName>
   </build>
 </project>
